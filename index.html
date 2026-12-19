@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenskart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-logo">
+            <div class="logo"></div>
+        </div>
+        <ul>
+            <li><a href="Eyeglasses">Eyeglasses</a></li>
+            <li><a href="Sunglasses">Sunglasses</a></li>
+            <li><a href="Contact Lenses">Contact Lenses</a></li>
+            <li><a href="Stores">Stores</a></li>
+            <li><a href="Try@Home">Try @ Home</a></li>
+        </ul>
+        <div class="buttons">
+            <div class="srch">
+                <i class="fa-solid fa-magnifying-glass" style="color: rgb(255, 255, 255);"></i>
+                <span>Search</span>
+            </div>
+            <a href="#"><i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i></a>
+            <a href="#"><i class="fa-solid fa-cart-shopping" style="color: rgb(255, 255, 255);"></i></a>
+            <a href="#"><i class="fa-regular fa-user" style="color: rgb(255, 255, 255);"></i></a>
+        </div>
+    </div>
+
+    <!-- hero -->
+    <section class="hero">
+        <div class="hero-video">
+            <video id="heroVideo" autoplay muted loop playsinline><source src="/videos/vid1.mp4" type="video/mp4"> </video>
+        </div>
+        
+        <div class="content">
+            <a href="#" class="explore">EXPLORE COLLECTION  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <!-- video controls -->
+        <div class="hero-controls">
+            <button id="muteBtn" class="control-btn" aria-label="Unmute video">
+            <span id="muteIcon"><i class="fa-solid fa-volume-off fa-2x"></i></span>
+        </button>
+
+        <button id="playBtn" class="control-btn" aria-label="Pause video">
+            <span id="playIcon"><i class="fa-solid fa-play fa-2x"></i></span>
+        </button>
+
+        <div class="video-arrows">
+            <button id="prevBtn" class="arrow-btn"> <i class="fa-solid fa-arrow-left fa-2x"></i> </button>
+            <button id="nextBtn" class="arrow-btn"> <i class="fa-solid fa-arrow-right fa-2x"></i> </button>
+        </div>
+        </div>
+    </section>
+    
+    <!-- categories -->
+    <section class="categories">
+        <div class="menu">
+            <span>CATEGORIES</span>
+            <h1>We <i>See</i> You</h1>
+            <ul>
+                <li><a href="#">Eyeglasses</a></li>
+                <li><a href="#">Sunglasses</a></li>
+                <li><a href="#">Special Power</a></li>
+                <li><a href="#">Contact Lenses</a></li>
+            </ul>
+        </div>
+        <div class="panel">
+            <div id="left-panel">
+                <img src="/images/cat1.png" alt="image"></image>
+            </div>
+
+            <div class="right-panel">
+                <div class="context">
+                    <span>IN FOCUS</span>
+                    <h1>Eyeglasses</h1>
+                    <p>Explore eyeglasses for every mood and<br> moment, from timeless classics to bold<br> designs that express your style.</p>
+                </div>
+                <a href="#" class="exp">EXPLORE ALL <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="explore-img">
+                    <div>
+                        <img src="/images/cat2.png" alt="men eyeglasses">
+                        <p>MEN EYEGLASSES</p>
+                        <a href="#">EXPLORE</a>
+                    </div>
+                    <div>
+                        <img src="/images/cat3.png" alt="women eyeglasses">
+                        <p>WOMEN EYEGLASSES</p>
+                        <a href="#">EXPLORE</a>
+                    </div>
+                    <div>
+                        <img src="/images/cat4.png" alt="kids eyeglasses">
+                        <p>KIDS EYEGLASSES</p>
+                        <a href="#">EXPLORE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trending">
+        <div class="top">
+            <img src="/images/trending1.png" alt="image">
+            <div class="text">
+                <h1>What's <br>Trending?</h1>
+                <p>Find your style inspiration with the<br> latest looks in eyewear fashion.</p>
+                <a href="#">EXPLORE STATEMENT SUNGLASSES <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="bottom">
+            <div id="left-img">
+                <img src="/images/trending2.jpg" alt="image">
+                <a href="#">EXPLORE STATEMENT EYEGLASSES <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div id="right-img">
+                <img src="/images/trending3.jpeg" alt="image">
+                <a href="#">EXPLORE SHANTNU NIKHIL <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- shapes -->
+     <section class="shapes">
+        <div class="box">
+            <p>SHAPES TRENDING NOW</p>
+            <h1>Find your shape</h1>
+            <ul>
+                <li><a href="#">Eyeglasses</a></li>
+                <li><a href="#">Sunglasses</a> </li>
+            </ul>
+        </div>
+        <div class="items" id="imageGallery">
+            <div class="itm">
+                <img src="/images/square.jpg" >
+                <p>SQUARE</p>
+            </div>
+            <div class="itm">
+                <img src="/images/rectangle.jpg">
+                <p>RECTANGLE</p>
+            </div>
+            <div class="itm">
+                <img src="/images/round.jpg">
+                <p>ROUND</p>
+            </div>
+            <div class="itm">
+                <img src="/images/cateye.jpg">
+                <p>CATEYE</p>
+            </div>
+            <div class="itm">
+                <img src="/images/aviator.jpg">
+                <p>AVIATOR</p>
+            </div>
+            <div class="itm">
+                <img src="/images/geometric.jpg">
+                <p>GEOMETRIC</p>
+            </div>
+            <div class="itm">
+                <img src="/images/clubmaster.jpg">
+                <p>CLUBMASTER</p>
+            </div>
+        </div>
+        <div class="arw">
+            <i class="fa-solid fa-arrow-left fa-2x" onclick="scrollGallery(-1)"></i>
+            <i class="fa-solid fa-arrow-right fa-2x" onclick="scrollGallery(1)"></i>
+        </div>
+     </section>
+
+     <!-- material stories -->
+     <section class="material">
+        <div class="story">
+            <span>EXPLORE BASED ON MATERIALS</span>
+            <h2>Material stories</h2>
+        </div>
+
+        <div class="container">
+            <div class="types">
+                <div class="typ active" data-target="acetate">
+                    <span>Acetate</span>
+                    <p>RICH COLORS</p>
+                </div>
+                <div class="typ" data-target="metal">
+                    <span>Metal</span>
+                    <p>SLEEK & STYLISH</p>
+                </div>
+                <div class="typ" data-target="titanium">
+                    <span>Titanium</span>
+                    <p>STRONG & DURABLE</p>
+                </div>                
+                <div class="typ" data-target="tr90">
+                    <span>TR90</span>
+                    <p>LIGHT & FLEXIBLE</p>
+                </div>
+                <div class="typ" data-target="steel">
+                    <span>Stainless Steel</span>
+                    <p>SLEEK & REFINED</p>
+                </div>
+            </div>
+            <div class="photos">
+                <div class="pht active" id="acetate">
+                    <img src="/images/acetate.jpg">
+                    <a href="Acetate">EXPLORE ACETATE FRAMES<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="pht" id="metal">
+                    <img src="/images/metal.jpg">
+                    <a href="Metal">EXPLORE METAL FRAMES<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="pht" id="titanium">
+                    <img src="/images/titanium.jpg">
+                    <a href="Titanium">EXPLORE TITANIUM FRAMES<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="pht" id="tr90">
+                    <img src="/images/tr90.jpg">
+                    <a href="TR90">EXPLORE TR90 FRAMES<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="pht" id="steel">
+                    <img src="/images/stainless-steel.jpg">
+                    <a href="steel">EXPLORE STAINLESS STEEL FRAMES<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- STORY  -->
+    <section class="fys">
+        <div class="frame">
+            <div id="info">
+                <p>EXCLUSIVELY AT LENSKART</p>
+                <h2>Frame<BR>your <i>story</i>.</h2>
+                <p id="bot">Contemporary,genuine & creative. Fashion is <br>timeless, but some pieces are made for the next <br>era.</p>
+            </div>
+            <div id="meller">
+                <img src="/images/story1.jpg">
+                <a href="meller">EXPLORE MELLER<i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <div id="left-img">
+                <img src="/images/story2.jpg">
+                <a href="prada">EXPLORE DEVIL WEARS PRADA <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div id="right-img">
+                <img src="/images/story3.jpg">
+                <a href="z">EXPLORE HUSTLR Z</a>
+            </div>
+        </div>
+    </section> 
+
+    <!-- brands -->
+    <section class="brands">
+        <div class="directory">
+            <p>THE DIRECTORY</p>
+            <h2>House of Brands</h2>
+        </div>
+
+        <div class="pics">
+            <div class="pic">
+                <img class="brand-bg" src="/images/vincent-chase.jpg" alt="vincent chase">
+                <a href="vincent" class="brand-logo"><img src="/images/vincent-chase-logo.svg"></a>
+            </div>
+            <div class="pic">
+                <img class="brand-bg" src="/images/john-jacobs.jpg" alt="john jacobs">
+                <a href="JJ" class="brand-logo"><img src="/images/john-jacobs-logo.svg"></a>
+            </div>
+            <div class="pic">
+                <img class="brand-bg" src="/images/lenskart-air.jpg" alt="lenskart-air">
+                <a href="air" class="brand-logo"><img src="/images/lenskart-air-logo.svg"></a>
+            </div>
+            <div class="pic">
+                <img class="brand-bg" src="/images/owndays.jpg" alt="owndays">
+                <a href="owndays" class="brand-logo"><img src="/images/owndays-logo.svg"></a>
+            </div>
+            <div class="pic">
+                <img class="brand-bg" src="/images/meller.jpg" alt="meller">
+                <a href="meller" class="brand-logo"><img src="/images/meller-logo.svg"></a>
+            </div>
+            <div class="pic">
+                <img class="brand-bg" src="/images/hustlr.jpg" alt="hustlr">
+                <a href="hustlr" class="brand-logo"><img src="/images/hustlr-logo.svg"></a>
+            </div>
+            <div class="pic">
+                <img class="brand-bg" src="/images/lpl.jpg" alt="lpl">
+                <a href="lpl" class="brand-logo"><img src="/images/lpl-logo.svg"></a>
+            </div>
+            <div class="pic">
+                <img class="brand-bg" src="/images/fossil.jpg" alt="fossil">
+                <a href="fossil" class="brand-logo"><img src="/images/fossil-logo.svg"></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- stores -->
+    <section class="our-stores">
+        <div class="see">
+            <p>OUR STORES</p>
+            <h2>Come</h2>
+            <h2 class="italic">See Us.</h2>
+            <ul>
+                <li><a href="test">Free Eye Test</a></li>
+                <li><a href="try-at-home">Try at home</a></li>
+                <li><a href="repair">Free Repair</a></li>
+                <li><a href="buy">Buy Online, Pick Anytime</a></li>
+            </ul>
+        </div>
+        
+    </section>
+
+    <!-- community -->
+    <section class="community">
+        <div class="streets">
+            <p>COMMUNITY</p>
+            <h2> Seen <i>on the Streets</i></h2>
+        </div>
+        <section class="gallery">
+            
+            <div class="video-card">
+                <a href="dark-night">
+                    <div class="media">
+                        <img src="images/dark-night.jpg" class="thumbnail" alt="Video thumbnail">
+                        <video class="hover-video" muted loop playsinline preload="none">
+                            <source src="videos/Dark-Knight.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="card-info">
+                        <p>DARK KNIGHT X LENSKART</p>
+                        <span>EXPLORE</span>
+                    </div>
+                </a>
+            </div>
+            <div class="video-card">
+                <a href="meller">
+                    <div class="media">
+                        <img src="images/meller-project.jpg" class="thumbnail" alt="Video thumbnail">
+
+                        <video class="hover-video" muted loop playsinline preload="none">
+                            <source src="videos/Meller.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="card-info">
+                        <p>MELLER PROJECT 03 NATURE</p>
+                        <span>EXPLORE</span>
+                    </div>
+                </a>
+            </div>
+            <div class="video-card">
+                <a href="jjsc">
+                    <div class="media">
+                        <img src="images/jjsc.jpg" class="thumbnail" alt="Video thumbnail">
+
+                        <video class="hover-video" muted loop playsinline preload="none">
+                            <source src="videos/JJ.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="card-info">
+                        <p>JOHN JACOBS SOCIAL CLUB</p>
+                        <span>EXPLORE</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </section>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="footer-items">
+            <div class="shop">
+                <ul> SHOP
+                    <li><a href="eyeglasses">Eyeglasses</a></li>
+                    <li><a href="sunglasses">Sunglasses</a></li>
+                    <li><a href="contact">Contact Lenses</a></li>
+                    <li><a href="Powers">Special Powers</a></li>
+                    <li><a href="store">Store Locator</a></li>
+                    <li><a href="try">Try @ Home</a></li>
+                    <li><a href="coupons">Lenskart Coupons</a></li>
+                </ul>
+            </div>
+            <div class="international">
+                <ul>INTERNATIONAL
+                    <li><a href="Singapore">Singapore</a></li>
+                    <li><a href="UAE">UAE</a></li>
+                </ul>
+            </div>
+            <div class="help">
+                <ul>HELP
+                    <li><a href="faqs">FAQs</a></li>
+                    <li><a href="guide">Buying Guide</a></li>
+                    <li><a href="frame-size">Frame Size</a></li>
+                    <li><a href="EMI">Card EMI</a></li>
+                    <li><a href="grievance">Grievance Redressal</a></li>
+                </ul>
+            </div>
+            <div class="company">
+                <ul>COMPANY 
+                    <li><a href="refer">Refer & Earn</a></li>
+                    <li><a href="Careers">Careers</a></li>
+                    <li><a href="blog">Engineering Blog</a></li>
+                    <li><a href="Corporate">Corporate</a></li>
+                    <li><a href="partner">Partner with Us</a></li>
+                </ul>
+            </div>
+            <div class="legal">
+                <ul>LEGAL 
+                    <li><a href="t&c">Terms & Conditions</a></li>
+                    <li><a href="Privacy">Privacy Policy</a></li>
+                    <li><a href="Disclaimer">Disclaimer</a></li>
+                    <li><a href="Cookies">Cookie Settings</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-btm">
+            <div class="lft">
+                <h1>DO MORE.</h1>
+                <h1 class="italic">BE MORE.</h1>
+            </div>
+            <div class="rht">
+                <div class="download">
+                    <span>Download the app</span>
+                    <a href="google-play"><img src="images/google-play.png"></a>
+                    <a href="app-store"><img src="/images/app-store.png"></a>
+                </div>
+                <div class="icons">
+                    <a href="insta"><i class="fa-brands fa-instagram fa-2x" style="color: rgb(255, 255, 255);"></i></a>
+                    <a href="youtube"><i class="fa-brands fa-youtube fa-2x" style="color: rgb(255, 255, 255);"></i></a>
+                    <a href="x"><i class="fa-brands fa-x-twitter fa-2x" style="color: rgb(255, 255, 255);"></i></a>
+                    <a href="facebook"><i class="fa-brands fa-facebook fa-2x" style="color: rgb(255, 255, 255);"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+     
+    
+    <script src="lk.js"></script>
+</body>
+</html>
